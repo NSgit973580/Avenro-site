@@ -4,7 +4,7 @@ title: Support
 ---
 # Avenro Support
 
-For help, [open a support issue](https://github.com/NSgit973580/Avenro-site/issues/new). Issues are public. Do not include passwords, recovery keys, financial records or other personal information. For a private enquiry, request a private contact route without including sensitive details.
+For help, email [avenro.support@protonmail.com](mailto:avenro.support@protonmail.com). Do not send passwords, recovery keys or financial records.
 
 ## Sync
 
