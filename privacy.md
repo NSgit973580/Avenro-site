@@ -28,6 +28,8 @@ You can edit your plans, change notification and biometric settings, or delete y
 
 ## Contact and complaints
 
+**Data controller:** Nick Stokes, operating as Avenro
+
 For privacy enquiries, email [avenro.support@protonmail.com](mailto:avenro.support@protonmail.com). Please avoid sending unnecessary financial information. UK residents may complain to the [Information Commissioner’s Office](https://ico.org.uk/make-a-complaint/).
 
 We will update this notice when our practices change.
